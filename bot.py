@@ -29,6 +29,9 @@ YTDL_OPTIONS = {
     "no_warnings": True,
     "default_search": "ytsearch",
     "source_address": "0.0.0.0",
+    # The default "web" client hands back googlevideo URLs that ffmpeg can't
+    # fetch (HTTP 403). The "android" client returns directly playable URLs.
+    "extractor_args": {"youtube": {"player_client": ["android"]}},
 }
 
 # Used to quickly expand playlist URLs into individual entries without
