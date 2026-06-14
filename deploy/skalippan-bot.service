@@ -1,0 +1,17 @@
+[Unit]
+Description=Skalippan Discord Music Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/skalippan-project
+# DISCORD_TOKEN is read from this file (KEY=VALUE, no quotes/export).
+EnvironmentFile=/home/ubuntu/skalippan-project/.env
+ExecStart=/home/ubuntu/skalippan-project/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

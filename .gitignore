@@ -1,5 +1,19 @@
+# Secrets / credentials — never commit
 .env
+.env.local
+cookies.txt
+*.cookies
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
 .venv/
 venv/
+.Python
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
